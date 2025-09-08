@@ -32,7 +32,3 @@ export const projects = [
     demo: null
   }
 ];
-<<<<<<< HEAD
-=======
-
->>>>>>> 9bd8d0a (Initial clean commit (utan node_modules/.next))
