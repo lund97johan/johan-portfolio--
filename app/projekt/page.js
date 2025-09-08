@@ -10,13 +10,6 @@ export default function Projekt() {
       <div className="grid gap-4 md:grid-cols-2">
         {projects.map((p) => <ProjectCard key={p.id} p={p} />)}
       </div>
-<<<<<<< HEAD
-      <p className="text-white/60 text-sm">
-        Denna sida använder samma källa som API:t <code>/api/projects</code> för att göra det lätt
-        att byta till klient-hämtning senare om det behövs.
-      </p>
-=======
->>>>>>> 9bd8d0a (Initial clean commit (utan node_modules/.next))
     </section>
   );
 }
