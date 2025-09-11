@@ -5,7 +5,7 @@ export default function Home() {
     <section className="space-y-6">
       <div className="card">
         <h1 className="text-2xl md:text-3xl font-bold tracking-tight">
-          Hej, jag är Johan – systemutvecklare.
+          Hej, Johan här! – Systemutvecklare.
         </h1>
         <p className="mt-3 text-white/80">
           Jag bygger pålitliga, eleganta lösningar med fokus på säkerhet,

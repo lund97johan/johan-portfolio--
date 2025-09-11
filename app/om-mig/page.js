@@ -44,25 +44,27 @@ export default function OmMig() {
           <ul className="list-disc pl-5 mt-2 space-y-1 text-white/80">
             <li>Webbapplikationer (frontend & backend)</li>
             <li>API:er och datamodellering</li>
-            <li>Rådgivning och implementering inom informationssäkerhet</li>
+            <li>Rådgivning och implementering inom systemutveckling/informationssäkerhet</li>
           </ul>
         </div>
 
         {/* Snabbfakta */}
         <aside className="card">
-          <h2 className="text-xl font-semibold">Snabbfakta</h2>
+          <h2 className="text-xl font-semibold">GitHub Profiler</h2>
           <dl className="mt-3 space-y-2 text-white/80">
             <div className="flex justify-between gap-4">
-              <dt className="text-white/60">Roll</dt>
-              <dd className="text-right">Systemutvecklare</dd>
+              <li>
+                <a href="https://github.com/lund97johan" target="_blank" rel="noopener noreferrer">
+      github.com/lund97johan
+    </a>
+              </li>
             </div>
             <div className="flex justify-between gap-4">
-              <dt className="text-white/60">Fokus</dt>
-              <dd className="text-right">Säker utveckling</dd>
-            </div>
-            <div className="flex justify-between gap-4">
-              <dt className="text-white/60">Plattformar</dt>
-              <dd className="text-right">Webb & moln</dd>
+              <li>
+                <a href="https://github.com/johan97lund" target="_blank" rel="noopener noreferrer">
+      github.com/johan97lund
+    </a>
+              </li>
             </div>
           </dl>
         </aside>
